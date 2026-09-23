@@ -210,5 +210,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 For questions, suggestions, or collaboration opportunities, please open an issue on GitHub.
 
 ---
-
-Made with ❤️ and JavaScript
